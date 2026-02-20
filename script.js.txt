@@ -1,0 +1,23 @@
+function searchCar() {
+
+    let car = document.getElementById("carName").value.toLowerCase();
+    let price = "";
+
+    if (car === "swift") {
+        price = "₹6 Lakhs";
+    } 
+    else if (car === "i20") {
+        price = "₹7 Lakhs";
+    } 
+    else if (car === "creta") {
+        price = "₹11 Lakhs";
+    } 
+    else if (car === "innova") {
+        price = "₹19 Lakhs";
+    } 
+    else {
+        price = "Car not found 😢";
+    }
+
+    document.getElementById("result").innerHTML = price;
+}

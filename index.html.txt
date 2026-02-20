@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Price Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚗 Car Price Finder</h1>
+        <p>Search your favourite car price</p>
+
+        <input type="text" id="carName" placeholder="Enter car name">
+        <button onclick="searchCar()">Search</button>
+
+        <h2 id="result"></h2>
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
